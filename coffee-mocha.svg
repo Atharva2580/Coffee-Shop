@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Mocha cup">
+  <rect width="400" height="260" rx="28" fill="#f5e2ce"/>
+  <rect x="106" y="78" width="188" height="104" rx="24" fill="#6b3a1f"/>
+  <rect x="132" y="54" width="136" height="34" rx="14" fill="#9b5a32"/>
+  <rect x="150" y="104" width="100" height="42" rx="14" fill="#3a2016"/>
+  <path d="M164 182c18 16 54 16 72 0" stroke="#7b4828" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="260" cy="126" r="18" fill="#d4914d"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" role="img" aria-label="Cold brew glass">
+  <rect width="400" height="260" rx="28" fill="#efe2cf"/>
+  <rect x="110" y="72" width="180" height="128" rx="24" fill="#4d2a1d"/>
+  <rect x="132" y="92" width="136" height="92" rx="18" fill="#7a3f24"/>
+  <path d="M152 182c16 18 80 18 96 0" stroke="#d4b07e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M164 78c0-22 18-38 36-38s36 16 36 38" stroke="#8a4d2e" stroke-width="10" stroke-linecap="round"/>
+</svg>
